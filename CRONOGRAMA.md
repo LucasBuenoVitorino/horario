@@ -40,13 +40,13 @@
 ### Terça-feira — 01/12
 - **14h – 15h**  → Realizar Atividade do Marcelo
 - **15h – 18h** → Realizar curso da Google
-- **Notas:**
+- **Notas: Hoje eu não fui para o NPI**
 
 ### Quarta-feira — 02/12
 - **14h – 16h** → Pensamento Computacional
 - **16h – 16:20** → Realizar o relatório da aula
 - **16:20 – 18h** → Realizar curso da Google
-- **Notas:**
+- **Notas: Hoje eu participei do curso de oratória realizada para as pessoas do NPI e ajudei a montar as rodas de alguns robôs.**
 - 
 ### Quinta-feira — 03/12
 - **14h – 18h** → Realizar curso da Google
