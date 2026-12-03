@@ -1,7 +1,7 @@
 # NPI
 # 📅 Cronograma Semanal — Tarde (14h às 18h)
 
-> Atualizado em: **30/11/2026**  
+> Atualizado em: **03/12/2026**  
 > Semana: **30/11 → 04/12/2026**
 
 ---
@@ -21,10 +21,10 @@
 | Dia          | 14h – 15h                    | 15h – 16h                          | 16h – 17h                    | 17h – 18h                  | Status |
 |--------------|------------------------------|------------------------------------|------------------------------|----------------------------|--------|
 | **Segunda**  | Estudar para prova de limites |Estudar para prova de limites    | Estudar para prova de limites     | Criar cronograma semanal   |    ✅    |
-| **Terça**    | Curso BootCamp SalesForce    | Curso BootCamp SalesForce          |  Curso BootCamp SalesForce   |  Curso BootCamp SalesForce         |        |
-| **Quarta**   | Estudar para prova de POO 2  | Estudar para prova de POO 2        | Estudar para prova de POO 2  | Estudar para prova de POO 2  |        |
+| **Terça**    | Curso BootCamp SalesForce    | Curso BootCamp SalesForce          |  Curso BootCamp SalesForce   |  Curso BootCamp SalesForce         |  ❌      |
+| **Quarta**   | Estudar para prova de POO 2  | Estudar para prova de POO 2        | Estudar para prova de POO 2  | Estudar para prova de POO 2  |   ✅     |
 | **Quinta**   |  Curso BootCamp SalesForce   | Curso BootCamp SalesForce          | Curso BootCamp SalesForce    |  Curso BootCamp SalesForce         |        |
-| **Sexta**    | Feriado                      | Feriado                            | Feriado                      | Feriado                     |        |
+| **Sexta**    |  Curso BootCamp SalesForce   |  Curso BootCamp SalesForce         |  Curso BootCamp SalesForce   |                      |        |
 
 > **Legenda:** ⬜ Planejado &nbsp;&nbsp; 🔄 Em andamento &nbsp;&nbsp; ✅ Concluído &nbsp;&nbsp; ❌ Cancelado
 
@@ -68,7 +68,7 @@
 
 ---
 
-*Última atualização: 30/11/2026*
+*Última atualização: 03/12/2026*
 
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
