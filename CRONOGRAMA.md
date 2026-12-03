@@ -23,7 +23,7 @@
 | **Segunda**  | Estudar para prova de limites |Estudar para prova de limites    | Estudar para prova de limites     | Criar cronograma semanal   |    ✅    |
 | **Terça**    | Curso BootCamp SalesForce    | Curso BootCamp SalesForce          |  Curso BootCamp SalesForce   |  Curso BootCamp SalesForce         |  ❌      |
 | **Quarta**   | Estudar para prova de POO 2  | Estudar para prova de POO 2        | Estudar para prova de POO 2  | Estudar para prova de POO 2  |   ✅     |
-| **Quinta**   |  Curso BootCamp SalesForce   | Curso BootCamp SalesForce          | Curso BootCamp SalesForce    |  Curso BootCamp SalesForce         |        |
+| **Quinta**   |  Curso BootCamp SalesForce   | Curso BootCamp SalesForce          | Curso BootCamp SalesForce    |  Curso BootCamp SalesForce         |   ✅     |
 | **Sexta**    |  Curso BootCamp SalesForce   |  Curso BootCamp SalesForce         |  Curso BootCamp SalesForce   |                      |        |
 
 > **Legenda:** ⬜ Planejado &nbsp;&nbsp; 🔄 Em andamento &nbsp;&nbsp; ✅ Concluído &nbsp;&nbsp; ❌ Cancelado
@@ -50,7 +50,7 @@
 - 
 ### Quinta-feira — 03/12
 - **14h – 18h** → Realizar curso da Google
-- **Notas:** 
+- **Notas: Hoje eu participei do último dia do curso de oratória realizado para as pessoas do NPI, onde os alunos se separaram em grupos para realizar apresentações e demonstrar o que foi aprendido, reconhecer erros ou manias realizadas durante a apresentação e dar continuidade no curso Trailhead Salesforce.** 
 
 ### Sexta-feira — 04/12
 - **14h – 16:30** → Realizar curso da Google
